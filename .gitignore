@@ -1,0 +1,15 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local model and datasets
+*.joblib
+Processed_Data/
+*.parquet
+
+# Generated results
+results/
+
+# macOS files
+.DS_Store
